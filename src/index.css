@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0a0f1c;
+  --color-surface: rgba(16, 23, 42, 0.6);
+  --color-neon-blue: #00f0ff;
+  --color-neon-blue-hover: #33f3ff;
+
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --shadow-neon: 0 0 10px rgba(0, 240, 255, 0.5), 0 0 20px rgba(0, 240, 255, 0.3);
+
+  --blur-glass: 12px;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-gray-200 antialiased selection:bg-neon-blue selection:text-black;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-surface backdrop-blur-glass border border-white/10 shadow-glass rounded-2xl;
+  }
+  
+  .glass-input {
+    @apply bg-black/30 border border-white/10 rounded-lg focus:outline-none focus:border-neon-blue focus:ring-1 focus:ring-neon-blue transition-colors text-white;
+  }
+
+  .btn-primary {
+    @apply px-6 py-3 rounded-full bg-neon-blue text-black font-semibold tracking-wider hover:bg-neon-blue-hover hover:shadow-neon transition-all duration-300;
+  }
+
+  .btn-outline {
+    @apply px-6 py-3 rounded-full border border-neon-blue text-neon-blue font-semibold tracking-wider hover:bg-neon-blue/10 hover:shadow-neon transition-all duration-300;
+  }
+  
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-neon-blue to-purple-500;
+  }
+  
+  .glow-icon {
+    @apply drop-shadow-[0_0_8px_rgba(0,240,255,0.8)];
+  }
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0f1c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00f0ff;
+}

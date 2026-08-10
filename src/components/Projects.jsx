@@ -1,0 +1,72 @@
+import React from 'react';
+import { FiGithub, FiExternalLink, FiFileText } from 'react-icons/fi';
+
+const Projects = () => {
+  const projects = [
+    {
+      id: 1,
+      title: "History Voyage",
+      description: "An interactive historical exploration platform. (Update this description)",
+      tags: ['React', 'Web'],
+      demoLink: 'https://history-voyage.vercel.app/',
+      repoLink: '#',
+      caseStudyLink: '#'
+    },
+    {
+      id: 2,
+      title: "Sheba Hub",
+      description: "Healthcare platform for Sheba Medical Center. (Update this description)",
+      tags: ['React', 'Healthcare'],
+      demoLink: 'https://shebahub.hitheal.org.il/',
+      repoLink: '#',
+      caseStudyLink: '#'
+    }
+  ];
+
+  return (
+    <section id="projects" className="py-20 px-4 sm:px-6 lg:px-8 relative">
+      <div className="max-w-7xl mx-auto">
+        <div className="text-center mb-16">
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">THE CORE <span className="text-neon-blue">/</span> PROJECTS</h2>
+          <p className="text-gray-400 max-w-2xl mx-auto">Exploring complex problems through scalable technical solutions.</p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {projects.map((project) => (
+            <div key={project.id} className="glass-panel p-6 flex flex-col group hover:-translate-y-2 transition-transform duration-300">
+              <h3 className="text-xl font-bold text-white group-hover:text-neon-blue transition-colors mb-3">
+                {project.title}
+              </h3>
+              <p className="text-gray-400 text-sm mb-6 flex-grow">
+                {project.description}
+              </p>
+              
+              <div className="flex flex-wrap gap-2 mb-6">
+                {project.tags.map(tag => (
+                  <span key={tag} className="text-xs px-2 py-1 bg-neon-blue/10 text-neon-blue rounded border border-neon-blue/20">
+                    {tag}
+                  </span>
+                ))}
+              </div>
+
+              <div className="flex items-center justify-between mt-auto pt-4 border-t border-white/10">
+                <a href={project.repoLink} className="text-gray-400 hover:text-white transition-colors" title="GitHub Repo">
+                  <FiGithub className="w-5 h-5" />
+                </a>
+                <a href={project.demoLink} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-neon-blue transition-colors" title="Live Demo">
+                  <FiExternalLink className="w-5 h-5" />
+                </a>
+                <a href={project.caseStudyLink} className="text-gray-400 hover:text-purple-400 transition-colors" title="Case Study">
+                  <FiFileText className="w-5 h-5" />
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Projects;
+
