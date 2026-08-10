@@ -1,69 +1,130 @@
 import React from 'react';
-import { FiLock, FiDownload, FiMail, FiPhone, FiLinkedin, FiGithub } from 'react-icons/fi';
+import { FiLock, FiDownload, FiMail, FiPhone, FiLinkedin, FiGithub, FiGlobe } from 'react-icons/fi';
 
 const AboutContact = () => {
   return (
-    <section id="about" className="py-20 px-4 sm:px-6 lg:px-8 relative">
-      <div className="max-w-7xl mx-auto">
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">THE PROFESSIONAL PIVOT <span className="text-neon-blue">/</span> ABOUT & CONTACT</h2>
-        </div>
-
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+    <section id="about" className="py-24 px-4 sm:px-6 lg:px-8 relative bg-transparent">
+      <div className="max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
           
-          {/* Left Column (About) */}
-          <div className="glass-panel p-8 flex flex-col items-center text-center">
-            <div className="w-32 h-32 rounded-full border-2 border-neon-blue/50 p-1 mb-6">
-              <div className="w-full h-full rounded-full bg-surface flex items-center justify-center overflow-hidden">
-                <img src="/portfolioIMG.jfif" alt="Profile" className="w-full h-full object-cover" />
+          {/* Left Sidebar - Sticky */}
+          <div className="lg:col-span-4 space-y-8 relative">
+            <div className="lg:sticky lg:top-32">
+              {/* Profile Image with cinematic vignette */}
+              <div className="relative w-48 h-48 md:w-64 md:h-64 rounded-full flex items-center justify-center overflow-hidden border border-white/10 shadow-2xl bg-[#0b0f19] mb-8 mx-auto lg:mx-0">
+                <img 
+                  src="/portfolioIMG.jfif" 
+                  alt="Guy Cohen" 
+                  className="w-full h-full object-cover opacity-90 saturate-50 contrast-125" 
+                />
+                <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_40%,#0b0f19_90%)]"></div>
+              </div>
+
+              {/* Location */}
+              <div className="flex flex-col items-center lg:items-start space-y-6">
+                <div className="flex items-center space-x-3 text-gray-300">
+                  <FiGlobe className="text-xl text-neon-blue" />
+                  <span className="font-mono text-sm">Tel Aviv, Israel (GMT+3)</span>
+                </div>
+                
+                {/* Languages */}
+                <div className="flex space-x-3">
+                  <span className="px-4 py-1.5 rounded-full border border-white/10 text-xs font-mono text-gray-300 bg-white/5 hover:bg-white/10 transition-colors cursor-default">English</span>
+                  <span className="px-4 py-1.5 rounded-full border border-white/10 text-xs font-mono text-gray-300 bg-white/5 hover:bg-white/10 transition-colors cursor-default">Hebrew</span>
+                </div>
               </div>
             </div>
-            <p className="text-gray-300 mb-8 leading-relaxed">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet.
-            </p>
-            <a href="/path-to-resume.pdf" download className="btn-outline w-full flex items-center justify-center space-x-2">
-              <FiDownload />
-              <span>DOWNLOAD RESUME</span>
-            </a>
           </div>
 
-          {/* Middle Column (Contact Details) */}
-          <div className="glass-panel p-8 lg:col-span-1 flex flex-col justify-center items-center text-center h-full">
-            <h3 className="text-xl font-bold text-white mb-8">GET IN TOUCH</h3>
+          {/* Right Content Area */}
+          <div className="lg:col-span-8">
             
-            <div className="space-y-4 w-full">
-              <a href="mailto:your.email@example.com" className="flex items-center space-x-4 text-gray-300 hover:text-neon-blue transition-colors group p-4 rounded-lg bg-white/5 hover:bg-white/10 border border-white/5 hover:border-neon-blue/30 w-full">
-                <FiMail className="text-2xl group-hover:scale-110 transition-transform text-neon-blue" />
-                <span className="font-mono text-sm tracking-wide">Email Me</span>
-              </a>
+            {/* Header Area */}
+            <div className="mb-12 text-center lg:text-left">
+              <h1 className="text-5xl md:text-6xl font-bold text-white mb-2 tracking-tight">Guy Cohen</h1>
+              <h2 className="text-xl md:text-2xl text-gray-400 font-light mb-8">Fullstack Developer</h2>
               
-              <a href="tel:+1234567890" className="flex items-center space-x-4 text-gray-300 hover:text-neon-blue transition-colors group p-4 rounded-lg bg-white/5 hover:bg-white/10 border border-white/5 hover:border-neon-blue/30 w-full">
-                <FiPhone className="text-2xl group-hover:scale-110 transition-transform text-neon-blue" />
-                <span className="font-mono text-sm tracking-wide">Call Me</span>
-              </a>
+              {/* Contact Pills */}
+              <div className="flex flex-wrap justify-center lg:justify-start gap-4">
+                <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white transition-all">
+                  <FiGithub className="text-lg" /> <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-[#0077b5]/10 hover:border-[#0077b5]/50 hover:text-[#0077b5] transition-all">
+                  <FiLinkedin className="text-lg" /> <span>LinkedIn</span>
+                </a>
+                <a href="mailto:your.email@example.com" className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-neon-blue/10 hover:border-neon-blue/50 hover:text-neon-blue transition-all">
+                  <FiMail className="text-lg" /> <span>Email</span>
+                </a>
+                <a href="/path-to-resume.pdf" download className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-purple-500/30 text-sm font-medium text-purple-400 hover:bg-purple-500/10 transition-all ml-0 lg:ml-2">
+                  <FiDownload className="text-lg" /> <span>Resume</span>
+                </a>
+              </div>
             </div>
 
-            <div className="flex space-x-6 mt-10 pt-8 border-t border-white/10 w-full justify-center">
-              <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#0077b5] transition-colors p-3 rounded-full hover:bg-white/10">
-                <FiLinkedin className="text-3xl" />
-              </a>
-              <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-white transition-colors p-3 rounded-full hover:bg-white/10">
-                <FiGithub className="text-3xl" />
-              </a>
+            {/* Bio */}
+            <div className="prose prose-invert max-w-none mb-20">
+              <p className="text-gray-300 text-lg leading-relaxed font-light">
+                Guy is a Tel Aviv-based fullstack developer with a passion for transforming complex technical challenges into scalable, elegant software solutions. His work spans high-performance web applications, interactive user interfaces, and robust backend architectures.
+              </p>
             </div>
+
+            {/* Work Experience Section */}
+            <div>
+              <h3 className="text-4xl font-bold text-white mb-12 tracking-tight">Work Experience</h3>
+              
+              <div className="space-y-16">
+                
+                {/* Filler Role 1 */}
+                <div className="relative border-l border-white/10 pl-8 pb-4 group hover:border-white/30 transition-colors duration-300">
+                  <div className="absolute w-3 h-3 bg-neon-blue rounded-full -left-[6.5px] top-2 shadow-[0_0_10px_rgba(0,255,255,0.5)] group-hover:scale-125 transition-transform duration-300"></div>
+                  <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
+                    <h4 className="text-2xl font-bold text-white">TechCorp Inc.</h4>
+                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full">2023 - Present</span>
+                  </div>
+                  <h5 className="text-neon-blue font-medium mb-6 text-lg">Senior Fullstack Developer</h5>
+                  <ul className="list-disc list-inside text-gray-400 space-y-3 text-base leading-relaxed">
+                    <li>Architected and deployed scalable REST APIs serving 10,000+ daily active users.</li>
+                    <li>Redesigned the core React dashboard, improving load times by 30% and user retention by 15%.</li>
+                    <li>Mentored junior developers and implemented rigorous CI/CD pipelines.</li>
+                  </ul>
+                </div>
+
+                {/* Filler Role 2 */}
+                <div className="relative border-l border-white/10 pl-8 pb-4 group hover:border-white/30 transition-colors duration-300">
+                  <div className="absolute w-3 h-3 bg-gray-600 rounded-full -left-[6.5px] top-2 group-hover:bg-white/50 transition-colors duration-300"></div>
+                  <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
+                    <h4 className="text-2xl font-bold text-white">StartupXYZ</h4>
+                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full">2021 - 2023</span>
+                  </div>
+                  <h5 className="text-gray-300 font-medium mb-6 text-lg">Frontend Engineer</h5>
+                  <ul className="list-disc list-inside text-gray-400 space-y-3 text-base leading-relaxed">
+                    <li>Developed responsive, pixel-perfect UI components using React and Tailwind CSS.</li>
+                    <li>Integrated real-time WebSockets for live data monitoring dashboards.</li>
+                  </ul>
+                </div>
+
+                {/* Military Experience */}
+                <div className="relative border-l border-purple-500/30 pl-8 group hover:border-purple-500/50 transition-colors duration-300">
+                  <div className="absolute w-3 h-3 bg-purple-500 rounded-full -left-[6.5px] top-2 shadow-[0_0_10px_rgba(168,85,247,0.5)] group-hover:scale-125 transition-transform duration-300"></div>
+                  <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
+                    <div className="flex items-center space-x-3">
+                      <h4 className="text-2xl font-bold text-white">Defense Sector</h4>
+                      <FiLock className="text-purple-400 text-xl" />
+                    </div>
+                    <span className="text-sm text-purple-400/50 font-mono mt-1 sm:mt-0 bg-purple-500/10 px-3 py-1 rounded-full border border-purple-500/20">2018 - 2021</span>
+                  </div>
+                  <h5 className="text-purple-400 font-medium mb-6 text-lg">Technical Role</h5>
+                  <div className="bg-purple-900/10 border border-purple-500/20 rounded-lg p-5">
+                    <p className="text-gray-400 text-base leading-relaxed italic">
+                      Discretion maintained. Technical experience details provided upon request during the interview process.
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
           </div>
-
-          {/* Right Column (Military Experience) */}
-          <div className="glass-panel p-8 border-purple-500/30 bg-purple-900/10 h-full">
-            <div className="flex items-center space-x-3 mb-6 border-b border-purple-500/20 pb-4">
-              <FiLock className="text-purple-400 text-2xl" />
-              <h3 className="text-lg font-bold text-white tracking-wider">DEFENSE SECTOR EXPERIENCE</h3>
-            </div>
-            <p className="text-gray-300 font-mono text-sm leading-relaxed border-l-2 border-purple-500/50 pl-4">
-              Discretion maintained. Technical experience details provided upon request during interview process.
-            </p>
-          </div>
-
         </div>
       </div>
     </section>
