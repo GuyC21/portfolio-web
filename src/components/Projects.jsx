@@ -6,10 +6,10 @@ const Projects = () => {
     {
       id: 1,
       title: "History Voyage",
-      description: "An interactive historical exploration platform. (Update this description)",
-      tags: ['React', 'Web'],
+      description: "An interactive geospatial web app mapping over 29,000 historical sites across the Mediterranean, allowing you to explore and understand the heritage of the spot you stand upon.",
+      tags: ['React', 'Full-Stack', "Docker",'GeoDjango', 'PostGIS', 'Supabase', 'Leaflet',],
       demoLink: 'https://history-voyage.vercel.app/',
-      repoLink: '#',
+      repoLink: 'https://github.com/GuyC21/HistoryVoyage.git',
       caseStudyLink: '#'
     },
     {
@@ -18,6 +18,15 @@ const Projects = () => {
       description: "Healthcare platform for Sheba Medical Center. (Update this description)",
       tags: ['React', 'Healthcare'],
       demoLink: 'https://shebahub.hitheal.org.il/',
+      repoLink: '#',
+      caseStudyLink: '#'
+    },
+    {
+      id: 3,
+      title: "COMING SOON",
+      description: "COMING SOON",
+      tags: ['Coming Soon'],
+      demoLink: '#',
       repoLink: '#',
       caseStudyLink: '#'
     }
