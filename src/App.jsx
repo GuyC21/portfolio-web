@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useLayoutEffect, useEffect } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import Navbar from './components/Navbar';
@@ -19,6 +19,60 @@ const pageTransition = {
   duration: 0.4,
 };
 
+// Offset for fixed navbar (64px for h-16 + 16px extra padding = 80px)
+const NAVBAR_OFFSET = 80;
+
+function scrollToTarget(id, behavior = 'auto') {
+  const element = document.getElementById(id);
+  if (element) {
+    const top = element.getBoundingClientRect().top + window.scrollY - NAVBAR_OFFSET;
+    window.scrollTo({ top, behavior });
+  }
+}
+
+// Wrapper for the Home Page to handle perfect scrolling
+function HomeRoute() {
+  const location = useLocation();
+
+  // useLayoutEffect runs synchronously before the browser paints the fade-in
+  useLayoutEffect(() => {
+    if (location.hash) {
+      const id = location.hash.replace('#', '');
+      scrollToTarget(id, 'auto');
+    } else {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Handle smooth scroll for same-page navigation
+  useEffect(() => {
+    if (location.hash) {
+      const id = location.hash.replace('#', '');
+      scrollToTarget(id, 'smooth');
+    } else if (location.pathname === '/') {
+       window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }, [location]);
+
+  return (
+    <>
+      <Hero />
+      <Projects />
+      <TechStack />
+    </>
+  );
+}
+
+// Wrapper for the About Page to handle perfect scrolling
+function AboutRoute() {
+  useLayoutEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }, []);
+
+  return <AboutContact />;
+}
+
 function App() {
   const location = useLocation();
 
@@ -37,14 +91,12 @@ function App() {
           <Routes location={location} key={location.pathname}>
             <Route path="/" element={
               <motion.div initial="initial" animate="in" exit="out" variants={pageVariants} transition={pageTransition}>
-                <Hero />
-                <Projects />
-                <TechStack />
+                <HomeRoute />
               </motion.div>
             } />
             <Route path="/about" element={
               <motion.div initial="initial" animate="in" exit="out" variants={pageVariants} transition={pageTransition}>
-                <AboutContact />
+                <AboutRoute />
               </motion.div>
             } />
           </Routes>
