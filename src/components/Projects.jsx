@@ -7,7 +7,7 @@ const Projects = () => {
       id: 1,
       title: "History Voyage",
       description: "An interactive geospatial web app mapping over 29,000 historical sites across the Mediterranean, allowing you to explore and understand the heritage of the spot you stand upon.",
-      tags: ['React', 'Full-Stack', "Docker",'GeoDjango', 'PostGIS', 'Supabase', 'Leaflet',],
+      tags: ['React', 'Full-Stack', 'Docker','GeoDjango', 'Django', 'PostGIS', 'Supabase', 'Leaflet',],
       demoLink: 'https://history-voyage.vercel.app/',
       repoLink: 'https://github.com/GuyC21/HistoryVoyage.git',
       caseStudyLink: '#'
@@ -15,8 +15,8 @@ const Projects = () => {
     {
       id: 2,
       title: "Sheba Hub",
-      description: "Healthcare platform for Sheba Medical Center. (Update this description)",
-      tags: ['React', 'Healthcare'],
+      description: "A platform connecting Sheba researchers, students, and apprentices to advance clinical research, innovation, and academic and medical career development.",
+      tags: ['React','Front-End', '250+ Active Users', 'Healthcare'],
       demoLink: 'https://shebahub.hitheal.org.il/',
       repoLink: '#',
       caseStudyLink: '#'

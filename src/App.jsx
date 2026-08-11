@@ -105,7 +105,7 @@ function App() {
 
       <footer className="py-8 text-center border-t border-white/5 mt-20">
         <p className="text-gray-500 text-sm">
-          &copy; {new Date().getFullYear()} JD.DEV. Crafted with React & Tailwind CSS.
+          &copy; {new Date().getFullYear()} Guy Cohen. Crafted with React & Tailwind CSS.
         </p>
       </footer>
     </div>

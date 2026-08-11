@@ -1,8 +1,8 @@
 import React from 'react';
 import { 
-  SiReact, SiNextdotjs, SiTailwindcss, SiTypescript, SiHtml5,
-  SiNodedotjs, SiExpress, SiPython, SiPostgresql, SiMongodb,
-  SiDocker, SiKubernetes, SiGithubactions, SiLinux
+  SiReact, SiTailwindcss, SiTypescript, SiHtml5, SiVite,
+  SiDjango, SiPython, SiPostgresql, SiMongodb,
+  SiDocker, SiKubernetes, SiGithubactions, SiLinux, 
 } from 'react-icons/si';
 import { FaAws } from 'react-icons/fa';
 
@@ -12,7 +12,7 @@ const TechStack = () => {
       title: "FRONTEND",
       icons: [
         { Icon: SiReact, name: "React" },
-        { Icon: SiNextdotjs, name: "Next.js" },
+        { Icon: SiVite, name: "Vite" },
         { Icon: SiTailwindcss, name: "Tailwind CSS" },
         { Icon: SiTypescript, name: "TypeScript" },
         { Icon: SiHtml5, name: "HTML5" }
@@ -21,8 +21,7 @@ const TechStack = () => {
     {
       title: "BACKEND",
       icons: [
-        { Icon: SiNodedotjs, name: "Node.js" },
-        { Icon: SiExpress, name: "Express" },
+        { Icon: SiDjango, name: "Django" },
         { Icon: SiPython, name: "Python" },
         { Icon: SiPostgresql, name: "PostgreSQL" },
         { Icon: SiMongodb, name: "MongoDB" }
