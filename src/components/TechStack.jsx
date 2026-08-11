@@ -1,10 +1,10 @@
 import React from 'react';
 import { 
   SiReact, SiTailwindcss, SiTypescript, SiHtml5, SiVite,
-  SiDjango, SiPython, SiPostgresql, SiMongodb,
-  SiDocker, SiKubernetes, SiGithubactions, SiLinux, 
+  SiDjango, SiPython,
+  SiDocker, SiGithubactions, 
 } from 'react-icons/si';
-import { FaAws } from 'react-icons/fa';
+import { FaDatabase } from 'react-icons/fa';
 
 const TechStack = () => {
   const categories = [
@@ -23,18 +23,14 @@ const TechStack = () => {
       icons: [
         { Icon: SiDjango, name: "Django" },
         { Icon: SiPython, name: "Python" },
-        { Icon: SiPostgresql, name: "PostgreSQL" },
-        { Icon: SiMongodb, name: "MongoDB" }
+        { Icon: FaDatabase, name: "PostgreSQL®" },
       ]
     },
     {
       title: "CLOUD & DEVOPS",
       icons: [
-        { Icon: FaAws, name: "AWS" },
         { Icon: SiDocker, name: "Docker" },
-        { Icon: SiKubernetes, name: "Kubernetes" },
         { Icon: SiGithubactions, name: "CI/CD" },
-        { Icon: SiLinux, name: "Linux" }
       ]
     }
   ];

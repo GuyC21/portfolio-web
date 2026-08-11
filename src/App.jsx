@@ -103,9 +103,12 @@ function App() {
         </AnimatePresence>
       </main>
 
-      <footer className="py-8 text-center border-t border-white/5 mt-20">
-        <p className="text-gray-500 text-sm">
+      <footer className="py-8 px-4 text-center border-t border-white/5 mt-20">
+        <p className="text-gray-500 text-sm mb-2">
           &copy; {new Date().getFullYear()} Guy Cohen. Crafted with React & Tailwind CSS.
+        </p>
+        <p className="text-gray-600 text-xs max-w-2xl mx-auto">
+          PostgreSQL is a registered trademark of the PostgreSQL Community Association of Canada, and used with their permission.
         </p>
       </footer>
     </div>
