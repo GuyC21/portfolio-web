@@ -21,12 +21,7 @@ const AboutContact = () => {
               </div>
 
               {/* Location */}
-              <div className="flex flex-col items-center lg:items-start space-y-6">
-                <div className="flex items-center space-x-3 text-gray-300">
-                  <FiGlobe className="w-5 h-5 text-gray-300 flex-shrink-0" />
-                  <span className="font-mono text-sm">Tel Aviv, Israel (GMT+3)</span>
-                </div>
-                
+              <div className="flex flex-col items-center lg:items-start space-y-6">    
                 {/* Languages */}
                 <div className="flex space-x-3">
                   <span className="px-4 py-1.5 rounded-full border border-white/10 text-xs font-mono text-gray-300 bg-white/5 hover:bg-white/10 transition-colors cursor-default">English</span>
@@ -64,7 +59,7 @@ const AboutContact = () => {
             {/* Bio */}
             <div className="prose prose-invert max-w-none mb-20">
               <p className="text-gray-300 text-lg leading-relaxed font-light">
-                Guy is a Tel Aviv-based fullstack developer with a passion for transforming complex technical challenges into scalable, elegant software solutions. His work spans high-performance web applications, interactive user interfaces, and robust backend architectures.
+                About to graduate from Holon Institute of Technology with a B.Sc in Computer Science. Former Data Analysis team leader. Looking to apply the analytical background and web development skills in a Developer role.
               </p>
             </div>
 
@@ -74,51 +69,107 @@ const AboutContact = () => {
               
               <div className="space-y-16">
                 
-                {/* Filler Role 1 */}
+                {/* Role 1 */}
                 <div className="relative border-l border-white/10 pl-8 pb-4 group hover:border-white/30 transition-colors duration-300">
                   <div className="absolute w-3 h-3 bg-neon-blue rounded-full -left-[6.5px] top-2 shadow-[0_0_10px_rgba(0,255,255,0.5)] group-hover:scale-125 transition-transform duration-300"></div>
                   <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
-                    <h4 className="text-2xl font-bold text-white">TechCorp Inc.</h4>
-                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full">2023 - Present</span>
+                    <h4 className="text-2xl font-bold text-white">Sheba Medical Center (College Project)</h4>
+                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full">Sep 2025 - June 2026</span>
                   </div>
-                  <h5 className="text-neon-blue font-medium mb-6 text-lg">Senior Fullstack Developer</h5>
+                  <h5 className="text-neon-blue font-medium mb-6 text-lg">Front-End Developer</h5>
                   <ul className="list-disc list-inside text-gray-400 space-y-3 text-base leading-relaxed">
-                    <li>Architected and deployed scalable REST APIs serving 10,000+ daily active users.</li>
-                    <li>Redesigned the core React dashboard, improving load times by 30% and user retention by 15%.</li>
-                    <li>Mentored junior developers and implemented rigorous CI/CD pipelines.</li>
+                    <li>Engineered the client-side architecture using React, React Router and JavaScript for a platform connecting researchers with students and interns interested in clinical experience, successfully supporting 200+ active users.</li>
+                    <li>Developed a fully responsive interface, ensuring a seamless user experience across mobile and desktop for both researchers and students.</li>
+                    <li>Managed version control and codebase integration using GitHub, Collaborated closely with the backend team to define API structure and establish clear communication guidelines and data retrieval workflows</li>
                   </ul>
                 </div>
 
-                {/* Filler Role 2 */}
+                {/* Role 2 */}
+                <div className="relative border-l border-white/10 pl-8 pb-4 group hover:border-white/30 transition-colors duration-300">
+                  <div className="absolute w-3 h-3 bg-gray-600 rounded-full -left-[6.5px] top-2 group-hover:bg-white/50 transition-colors duration-300"></div>
+                  <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-6">
+                    <h4 className="text-2xl font-bold text-white">Public Sector</h4>
+                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full">2018-2021, 2023-2025</span>
+                  </div>
+
+                  {/* First Position */}
+                  <div className="mb-8">
+                    <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-4">
+                      <h5 className="text-neon-blue font-medium text-lg">Data Analytics Team Leader</h5>
+                      <span className="text-xs text-gray-500 font-mono mt-1 sm:mt-0">Sep 2020 - Aug 2021</span>
+                    </div>
+                    <ul className="list-disc list-inside text-gray-400 space-y-3 text-base leading-relaxed">
+                      <li>Lead a team of 5 Data Analysts</li>
+                      <li>Analyzed large datasets using SOLR and SQL to extract actionable insights using dashboards and reports to convey complex data in a simplified way.</li>
+                      <li>Led projects improving team efficiency and workflows.</li>
+                      <li>Executed short and long-term projects while interacting effectively with several multidisciplinary teams.</li>
+                      <li>Implemented training programs for effective integration of new members to the team.</li>
+                    </ul>
+                  </div>
+
+                  {/* Second Position (Filler for the next one in the same company) */}
+                  <div>
+                    <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-4">
+                      <h5 className="text-gray-300 font-medium text-lg">Data Analyst</h5>
+                      <span className="text-xs text-gray-500 font-mono mt-1 sm:mt-0">Dec 2018 - Sep 2020, Oct 2023 - December 2025</span>
+                    </div>
+                    <ul className="list-disc list-inside text-gray-400 space-y-3 text-base leading-relaxed">
+                      <li>Integrated complex data from multiple systems to generate clear insights.</li>
+                      <li>Analyzed extensive datasets efficiently.</li>
+                      <li>Operated effectively under high-pressure conditions and strict deadlines.</li>
+                      <li>Utilized advanced data retrieval technologies.</li>
+                      <li>Collaborated closely with technological departments and large teams (~30 members).</li>
+                    </ul>
+                  </div>
+                </div>
+
+                {/* Role 3 */}
+                <div className="relative border-l border-white/10 pl-8 pb-4 group hover:border-white/30 transition-colors duration-300">
+                  <div className="absolute w-3 h-3 bg-neon-blue rounded-full -left-[6.5px] top-2 shadow-[0_0_10px_rgba(0,255,255,0.5)] group-hover:scale-125 transition-transform duration-300"></div>
+                  <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
+                    <h4 className="text-2xl font-bold text-white">First Robotics Competition</h4>
+                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full">Sep 2015 - Aug 2018</span>
+                  </div>
+                  <h5 className="text-neon-blue font-medium mb-6 text-lg">Member and Team Leader</h5>
+                  <ul className="list-disc list-inside text-gray-400 space-y-3 text-base leading-relaxed">
+                    <li>Took part at leading the team to high ranking at the Israeli Championship.</li>
+                    <li>Participated at the International Championship at Detroit.</li>
+                  </ul>
+                </div>
+
+              </div>
+            </div>
+
+            {/* Education Section */}
+            <div className="mt-20">
+              <h3 className="text-4xl font-bold text-white mb-12 tracking-tight">Education</h3>
+              
+              <div className="space-y-16">
+                
+                {/* Filler Education 1 */}
+                <div className="relative border-l border-white/10 pl-8 pb-4 group hover:border-white/30 transition-colors duration-300">
+                  <div className="absolute w-3 h-3 bg-neon-blue rounded-full -left-[6.5px] top-2 shadow-[0_0_10px_rgba(0,255,255,0.5)] group-hover:scale-125 transition-transform duration-300"></div>
+                  <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
+                    <h4 className="text-2xl font-bold text-white">Holon Institute Of Technology</h4>
+                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full">2023-2026</span>
+                  </div>
+                  <h5 className="text-gray-300 font-medium mb-4 text-lg">B.Sc. in Computer Science</h5>
+                  <p className="text-gray-400 text-base leading-relaxed">
+                    Gpa of 90
+                  </p>
+                </div>
+
+                {/* Filler Education 2 */}
                 <div className="relative border-l border-white/10 pl-8 pb-4 group hover:border-white/30 transition-colors duration-300">
                   <div className="absolute w-3 h-3 bg-gray-600 rounded-full -left-[6.5px] top-2 group-hover:bg-white/50 transition-colors duration-300"></div>
                   <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
-                    <h4 className="text-2xl font-bold text-white">StartupXYZ</h4>
-                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full">2021 - 2023</span>
+                    <h4 className="text-2xl font-bold text-white">Tech Academy</h4>
+                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full">2016 - 2017</span>
                   </div>
-                  <h5 className="text-gray-300 font-medium mb-6 text-lg">Frontend Engineer</h5>
-                  <ul className="list-disc list-inside text-gray-400 space-y-3 text-base leading-relaxed">
-                    <li>Developed responsive, pixel-perfect UI components using React and Tailwind CSS.</li>
-                    <li>Integrated real-time WebSockets for live data monitoring dashboards.</li>
-                  </ul>
-                </div>
-
-                {/* Military Experience */}
-                <div className="relative border-l border-purple-500/30 pl-8 group hover:border-purple-500/50 transition-colors duration-300">
-                  <div className="absolute w-3 h-3 bg-purple-500 rounded-full -left-[6.5px] top-2 shadow-[0_0_10px_rgba(168,85,247,0.5)] group-hover:scale-125 transition-transform duration-300"></div>
-                  <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
-                    <div className="flex items-center space-x-3">
-                      <h4 className="text-2xl font-bold text-white">Defense Sector</h4>
-                      <FiLock className="w-5 h-5 text-gray-300 flex-shrink-0" />
-                    </div>
-                    <span className="text-sm text-purple-400/50 font-mono mt-1 sm:mt-0 bg-purple-500/10 px-3 py-1 rounded-full border border-purple-500/20">2018 - 2021</span>
-                  </div>
-                  <h5 className="text-purple-400 font-medium mb-6 text-lg">Technical Role</h5>
-                  <div className="bg-purple-900/10 border border-purple-500/20 rounded-lg p-5">
-                    <p className="text-gray-400 text-base leading-relaxed italic">
-                      Discretion maintained. Technical experience details provided upon request during the interview process.
-                    </p>
-                  </div>
+                  <h5 className="text-gray-300 font-medium mb-4 text-lg">Fullstack Web Development Bootcamp</h5>
+                  <p className="text-gray-400 text-base leading-relaxed">
+                    Intensive 6-month program focused on modern JavaScript frameworks and backend architecture.
+                  </p>
                 </div>
 
               </div>
