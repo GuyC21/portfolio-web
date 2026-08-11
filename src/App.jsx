@@ -1,11 +1,12 @@
 import React, { useLayoutEffect, useEffect } from 'react';
-import { Routes, Route, useLocation } from 'react-router-dom';
+import { Routes, Route, useLocation, Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Projects from './components/Projects';
 import TechStack from './components/TechStack';
 import AboutContact from './components/AboutContact';
+import Credits from './components/Credits';
 
 const pageVariants = {
   initial: { opacity: 0, y: 20 },
@@ -77,7 +78,7 @@ function App() {
   const location = useLocation();
 
   return (
-    <div className="min-h-screen bg-background text-gray-200 font-sans selection:bg-neon-blue selection:text-black">
+    <div className="min-h-screen bg-background text-gray-200 font-sans selection:bg-neon-blue selection:text-black flex flex-col justify-between">
       {/* Background Decorative Elements */}
       <div className="fixed inset-0 z-[-1] overflow-hidden pointer-events-none">
         <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-neon-blue/5 blur-[120px]" />
@@ -86,7 +87,7 @@ function App() {
 
       <Navbar />
       
-      <main>
+      <main className="flex-grow">
         <AnimatePresence mode="wait">
           <Routes location={location} key={location.pathname}>
             <Route path="/" element={
@@ -99,6 +100,11 @@ function App() {
                 <AboutRoute />
               </motion.div>
             } />
+            <Route path="/credits" element={
+              <motion.div initial="initial" animate="in" exit="out" variants={pageVariants} transition={pageTransition}>
+                <Credits />
+              </motion.div>
+            } />
           </Routes>
         </AnimatePresence>
       </main>
@@ -107,9 +113,12 @@ function App() {
         <p className="text-gray-500 text-sm mb-2">
           &copy; {new Date().getFullYear()} Guy Cohen. Crafted with React & Tailwind CSS.
         </p>
-        <p className="text-gray-600 text-xs max-w-2xl mx-auto">
-          PostgreSQL is a registered trademark of the PostgreSQL Community Association of Canada, and used with their permission.
-        </p>
+        <Link 
+          to="/credits" 
+          className="text-xs text-gray-600 hover:text-neon-blue transition-colors duration-300 underline"
+        >
+          Open Source Licenses
+        </Link>
       </footer>
     </div>
   );

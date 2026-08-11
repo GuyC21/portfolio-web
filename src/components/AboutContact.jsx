@@ -23,7 +23,7 @@ const AboutContact = () => {
               {/* Location */}
               <div className="flex flex-col items-center lg:items-start space-y-6">
                 <div className="flex items-center space-x-3 text-gray-300">
-                  <FiGlobe className="text-xl text-neon-blue" />
+                  <FiGlobe className="w-5 h-5 text-gray-300 flex-shrink-0" />
                   <span className="font-mono text-sm">Tel Aviv, Israel (GMT+3)</span>
                 </div>
                 
@@ -46,17 +46,17 @@ const AboutContact = () => {
               
               {/* Contact Pills */}
               <div className="flex flex-wrap justify-center lg:justify-start gap-4">
-                <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white transition-all">
-                  <FiGithub className="text-lg" /> <span>GitHub</span>
+                <a href="https://github.com/GuyC21" target="_blank" rel="noopener noreferrer" className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white transition-all">
+                  <FiGithub className="w-5 h-5 flex-shrink-0" /> <span>GitHub</span>
                 </a>
-                <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-[#0077b5]/10 hover:border-[#0077b5]/50 hover:text-[#0077b5] transition-all">
-                  <FiLinkedin className="text-lg" /> <span>LinkedIn</span>
+                <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-[#0077B5]/10 hover:border-[#0077B5]/50 hover:text-[#0077B5] transition-all">
+                  <FiLinkedin className="w-5 h-5 flex-shrink-0" /> <span>LinkedIn</span>
                 </a>
                 <a href="mailto:your.email@example.com" className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-neon-blue/10 hover:border-neon-blue/50 hover:text-neon-blue transition-all">
-                  <FiMail className="text-lg" /> <span>Email</span>
+                  <FiMail className="w-5 h-5 flex-shrink-0 text-gray-300" /> <span>Email</span>
                 </a>
-                <a href="/path-to-resume.pdf" download className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-purple-500/30 text-sm font-medium text-purple-400 hover:bg-purple-500/10 transition-all ml-0 lg:ml-2">
-                  <FiDownload className="text-lg" /> <span>Resume</span>
+                <a href="/path-to-resume.pdf" download className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-white/10 hover:text-white transition-all ml-0 lg:ml-2">
+                  <FiDownload className="w-5 h-5 flex-shrink-0 text-gray-300" /> <span>Resume</span>
                 </a>
               </div>
             </div>
@@ -109,7 +109,7 @@ const AboutContact = () => {
                   <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
                     <div className="flex items-center space-x-3">
                       <h4 className="text-2xl font-bold text-white">Defense Sector</h4>
-                      <FiLock className="text-purple-400 text-xl" />
+                      <FiLock className="w-5 h-5 text-gray-300 flex-shrink-0" />
                     </div>
                     <span className="text-sm text-purple-400/50 font-mono mt-1 sm:mt-0 bg-purple-500/10 px-3 py-1 rounded-full border border-purple-500/20">2018 - 2021</span>
                   </div>

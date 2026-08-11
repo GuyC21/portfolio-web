@@ -60,13 +60,13 @@ const Projects = () => {
 
               <div className="flex items-center justify-between mt-auto pt-4 border-t border-white/10">
                 <a href={project.repoLink} className="text-gray-400 hover:text-white transition-colors" title="GitHub Repo">
-                  <FiGithub className="w-5 h-5" />
+                  <FiGithub className="w-5 h-5 flex-shrink-0" />
                 </a>
                 <a href={project.demoLink} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-neon-blue transition-colors" title="Live Demo">
-                  <FiExternalLink className="w-5 h-5" />
+                  <FiExternalLink className="w-5 h-5 flex-shrink-0" />
                 </a>
                 <a href={project.caseStudyLink} className="text-gray-400 hover:text-purple-400 transition-colors" title="Case Study">
-                  <FiFileText className="w-5 h-5" />
+                  <FiFileText className="w-5 h-5 flex-shrink-0" />
                 </a>
               </div>
             </div>

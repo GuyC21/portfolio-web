@@ -1,37 +1,18 @@
 import React from 'react';
-import { 
-  SiReact, SiTailwindcss, SiTypescript, SiHtml5, SiVite,
-  SiDjango, SiPython,
-  SiDocker, SiGithubactions, 
-} from 'react-icons/si';
-import { FaDatabase } from 'react-icons/fa';
 
 const TechStack = () => {
   const categories = [
     {
       title: "FRONTEND",
-      icons: [
-        { Icon: SiReact, name: "React" },
-        { Icon: SiVite, name: "Vite" },
-        { Icon: SiTailwindcss, name: "Tailwind CSS" },
-        { Icon: SiTypescript, name: "TypeScript" },
-        { Icon: SiHtml5, name: "HTML5" }
-      ]
+      skills: ["React", "Vite", "Tailwind CSS", "TypeScript", "HTML5", "JavaScript (ES6+)"]
     },
     {
-      title: "BACKEND",
-      icons: [
-        { Icon: SiDjango, name: "Django" },
-        { Icon: SiPython, name: "Python" },
-        { Icon: FaDatabase, name: "PostgreSQL®" },
-      ]
+      title: "BACKEND & DATABASES",
+      skills: ["Python", "Django", "PostgreSQL", "REST APIs", "Supabase"]
     },
     {
       title: "CLOUD & DEVOPS",
-      icons: [
-        { Icon: SiDocker, name: "Docker" },
-        { Icon: SiGithubactions, name: "CI/CD" },
-      ]
+      skills: ["Docker", "CI/CD Pipelines", "GitHub"]
     }
   ];
 
@@ -39,26 +20,35 @@ const TechStack = () => {
     <section id="tech" className="py-20 px-4 sm:px-6 lg:px-8 relative bg-black/50">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">THE PROOF <span className="text-neon-blue">/</span> TECH STACK</h2>
-          <p className="text-gray-400 max-w-2xl mx-auto">Modern tools for modern problems.</p>
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+           <span className="text-neon-blue">TECH STACK</span>
+          </h2>
+          <p className="text-gray-400 max-w-2xl mx-auto">
+            Technologies & tools powering my development workflow.
+          </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {categories.map((category, idx) => (
-            <div key={idx} className="glass-panel p-8 text-center group hover:border-neon-blue/40 transition-colors duration-500">
-              <h3 className="text-xl font-bold text-white tracking-widest mb-8 border-b border-white/10 pb-4 inline-block">
-                {category.title}
-              </h3>
-              
-              <div className="flex flex-wrap justify-center gap-6">
-                {category.icons.map((tech, i) => (
-                  <div key={i} className="flex flex-col items-center group/icon">
-                    <tech.Icon className="w-12 h-12 text-gray-400 group-hover/icon:text-neon-blue group-hover/icon:glow-icon transition-all duration-300" />
-                    <span className="text-xs text-gray-500 mt-2 opacity-0 group-hover/icon:opacity-100 transition-opacity">
-                      {tech.name}
+            <div 
+              key={idx} 
+              className="glass-panel p-8 text-center group hover:border-neon-blue/40 transition-all duration-500 hover:shadow-neon/20 flex flex-col justify-between"
+            >
+              <div>
+                <h3 className="text-lg font-bold text-white tracking-widest mb-8 border-b border-white/10 pb-4 inline-block">
+                  {category.title}
+                </h3>
+                
+                <div className="flex flex-wrap justify-center gap-3">
+                  {category.skills.map((skill, i) => (
+                    <span 
+                      key={i} 
+                      className="px-4 py-2 rounded-xl bg-white/5 border border-white/10 text-gray-300 text-sm font-medium hover:bg-neon-blue/10 hover:border-neon-blue hover:text-neon-blue hover:shadow-neon hover:-translate-y-0.5 transition-all duration-300 cursor-default"
+                    >
+                      {skill}
                     </span>
-                  </div>
-                ))}
+                  ))}
+                </div>
               </div>
             </div>
           ))}
