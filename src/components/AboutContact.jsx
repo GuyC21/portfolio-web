@@ -1,5 +1,5 @@
 import React from 'react';
-import { FiLock, FiDownload, FiMail, FiPhone, FiLinkedin, FiGithub, FiGlobe } from 'react-icons/fi';
+import { FiLock, FiMail, FiPhone, FiLinkedin, FiGithub, FiGlobe } from 'react-icons/fi';
 
 const AboutContact = () => {
   return (
@@ -37,21 +37,18 @@ const AboutContact = () => {
             {/* Header Area */}
             <div className="mb-12 text-center lg:text-left">
               <h1 className="text-5xl md:text-6xl font-bold text-white mb-2 tracking-tight">Guy Cohen</h1>
-              <h2 className="text-xl md:text-2xl text-gray-400 font-light mb-8">Fullstack Developer</h2>
+              <h2 className="text-xl md:text-2xl text-gray-400 font-light mb-8">Software Developer</h2>
               
               {/* Contact Pills */}
               <div className="flex flex-wrap justify-center lg:justify-start gap-4">
                 <a href="https://github.com/GuyC21" target="_blank" rel="noopener noreferrer" className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white transition-all">
                   <FiGithub className="w-5 h-5 flex-shrink-0" /> <span>GitHub</span>
                 </a>
-                <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener noreferrer" className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-[#0077B5]/10 hover:border-[#0077B5]/50 hover:text-[#0077B5] transition-all">
+                <a href="https://www.linkedin.com/in/guycohen21/" target="_blank" rel="noopener noreferrer" className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-[#0077B5]/10 hover:border-[#0077B5]/50 hover:text-[#0077B5] transition-all">
                   <FiLinkedin className="w-5 h-5 flex-shrink-0" /> <span>LinkedIn</span>
                 </a>
-                <a href="mailto:your.email@example.com" className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-neon-blue/10 hover:border-neon-blue/50 hover:text-neon-blue transition-all">
+                <a href="mailto:e4guycohen@outlook.com" className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-neon-blue/10 hover:border-neon-blue/50 hover:text-neon-blue transition-all">
                   <FiMail className="w-5 h-5 flex-shrink-0 text-gray-300" /> <span>Email</span>
-                </a>
-                <a href="/path-to-resume.pdf" download className="flex items-center space-x-2 px-5 py-2.5 rounded-full border border-white/10 text-sm font-medium text-gray-300 hover:bg-white/10 hover:text-white transition-all ml-0 lg:ml-2">
-                  <FiDownload className="w-5 h-5 flex-shrink-0 text-gray-300" /> <span>Resume</span>
                 </a>
               </div>
             </div>
@@ -96,7 +93,7 @@ const AboutContact = () => {
                   <div className="mb-8">
                     <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-4">
                       <h5 className="text-neon-blue font-medium text-lg">Data Analytics Team Leader</h5>
-                      <span className="text-xs text-gray-500 font-mono mt-1 sm:mt-0">Sep 2020 - Aug 2021</span>
+                      <span className="text-xs text-gray-500 font-mono mt-1 sm:mt-0">2020 - 2021</span>
                     </div>
                     <ul className="list-disc list-inside text-gray-400 space-y-3 text-base leading-relaxed">
                       <li>Lead a team of 5 Data Analysts</li>
@@ -111,12 +108,12 @@ const AboutContact = () => {
                   <div>
                     <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-4">
                       <h5 className="text-gray-300 font-medium text-lg">Data Analyst</h5>
-                      <span className="text-xs text-gray-500 font-mono mt-1 sm:mt-0">Dec 2018 - Sep 2020, Oct 2023 - December 2025</span>
+                      <span className="text-xs text-gray-500 font-mono mt-1 sm:mt-0">2018 - 2020, 2023 - 2025</span>
                     </div>
                     <ul className="list-disc list-inside text-gray-400 space-y-3 text-base leading-relaxed">
                       <li>Integrated complex data from multiple systems to generate clear insights.</li>
                       <li>Analyzed extensive datasets efficiently.</li>
-                      <li>Operated effectively under high-pressure conditions and strict deadlines.</li>
+                      <li>Operated effectively in fast-paced, dynamic environments.</li>
                       <li>Utilized advanced data retrieval technologies.</li>
                       <li>Collaborated closely with technological departments and large teams (~30 members).</li>
                     </ul>
@@ -128,9 +125,9 @@ const AboutContact = () => {
                   <div className="absolute w-3 h-3 bg-neon-blue rounded-full -left-[6.5px] top-2 shadow-[0_0_10px_rgba(0,255,255,0.5)] group-hover:scale-125 transition-transform duration-300"></div>
                   <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
                     <h4 className="text-2xl font-bold text-white">First Robotics Competition</h4>
-                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full">Sep 2015 - Aug 2018</span>
+                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full">2015 - 2018</span>
                   </div>
-                  <h5 className="text-neon-blue font-medium mb-6 text-lg">Member and Team Leader</h5>
+                  <h5 className="text-neon-blue font-medium mb-6 text-lg">Team Leader and Member</h5>
                   <ul className="list-disc list-inside text-gray-400 space-y-3 text-base leading-relaxed">
                     <li>Took part at leading the team to high ranking at the Israeli Championship.</li>
                     <li>Participated at the International Championship at Detroit.</li>
@@ -149,29 +146,35 @@ const AboutContact = () => {
                 {/* Filler Education 1 */}
                 <div className="relative border-l border-white/10 pl-8 pb-4 group hover:border-white/30 transition-colors duration-300">
                   <div className="absolute w-3 h-3 bg-neon-blue rounded-full -left-[6.5px] top-2 shadow-[0_0_10px_rgba(0,255,255,0.5)] group-hover:scale-125 transition-transform duration-300"></div>
-                  <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
-                    <h4 className="text-2xl font-bold text-white">Holon Institute Of Technology</h4>
-                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full">2023-2026</span>
+                  <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2 gap-y-2">
+                    <div className="flex flex-wrap items-baseline gap-3">
+                      <h4 className="text-2xl font-bold text-white">Holon Institute Of Technology</h4>
+                      <span className="text-neon-blue font-mono text-sm bg-neon-blue/10 px-2.5 py-0.5 rounded border border-neon-blue/20">GPA: 90</span>
+                    </div>
+                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full whitespace-nowrap">2023-2026</span>
                   </div>
-                  <h5 className="text-gray-300 font-medium mb-4 text-lg">B.Sc. in Computer Science</h5>
-                  <p className="text-gray-400 text-base leading-relaxed">
-                    Gpa of 90
-                  </p>
-                </div>
-
-                {/* Filler Education 2 */}
-                <div className="relative border-l border-white/10 pl-8 pb-4 group hover:border-white/30 transition-colors duration-300">
-                  <div className="absolute w-3 h-3 bg-gray-600 rounded-full -left-[6.5px] top-2 group-hover:bg-white/50 transition-colors duration-300"></div>
-                  <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2">
-                    <h4 className="text-2xl font-bold text-white">Tech Academy</h4>
-                    <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full">2016 - 2017</span>
+                  <h5 className="text-gray-300 font-medium mb-6 text-lg">B.Sc. in Computer Science</h5>
+                  
+                  {/* Key Courses Section */}
+                  <div className="mt-6">
+                    <h6 className="text-sm font-semibold text-gray-400 uppercase tracking-wider mb-4 border-b border-white/10 pb-2 inline-block">Key Coursework</h6>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      {[
+                        { name: "Data Structures", grade: 94 },
+                        { name: "Data Structures", grade: 94 },
+                        { name: "Object Oriented Programming", grade: 98 },
+                        { name: "Intro To Computer Science", grade: 95 },
+                        { name: "Automata and Formal Languages", grade: 100 },
+                        { name: "Complexity", grade: 98}
+                      ].map((course, i) => (
+                        <div key={i} className="flex justify-between items-center bg-white/5 border border-white/10 rounded-lg p-3 hover:bg-white/10 hover:border-neon-blue/30 transition-colors">
+                          <span className="text-sm text-gray-300">{course.name}</span>
+                          <span className="text-sm font-mono text-neon-blue font-medium">{course.grade}</span>
+                        </div>
+                      ))}
+                    </div>
                   </div>
-                  <h5 className="text-gray-300 font-medium mb-4 text-lg">Fullstack Web Development Bootcamp</h5>
-                  <p className="text-gray-400 text-base leading-relaxed">
-                    Intensive 6-month program focused on modern JavaScript frameworks and backend architecture.
-                  </p>
                 </div>
-
               </div>
             </div>
 

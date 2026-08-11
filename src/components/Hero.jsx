@@ -9,7 +9,7 @@ const Hero = () => {
         <div className="order-2 md:order-1 flex flex-col space-y-6 text-center md:text-left">
           <h2 className="text-neon-blue font-mono tracking-widest uppercase text-sm">Welcome to my portfolio</h2>
           <h1 className="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight">
-            FULLSTACK DEVELOPER <br />
+            SOFTWARE DEVELOPER <br />
           </h1>
           <p className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto md:mx-0">
             Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
