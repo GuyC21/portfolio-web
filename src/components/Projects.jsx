@@ -58,17 +58,36 @@ const Projects = () => {
                 ))}
               </div>
 
-              <div className="flex items-center justify-between mt-auto pt-4 border-t border-white/10">
-                <a href={project.repoLink} className="text-gray-400 hover:text-white transition-colors" title="GitHub Repo">
-                  <FiGithub className="w-5 h-5 flex-shrink-0" />
-                </a>
-                <a href={project.demoLink} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-neon-blue transition-colors" title="Live Demo">
-                  <FiExternalLink className="w-5 h-5 flex-shrink-0" />
-                </a>
-                <a href={project.caseStudyLink} className="text-gray-400 hover:text-purple-400 transition-colors" title="Case Study">
-                  <FiFileText className="w-5 h-5 flex-shrink-0" />
-                </a>
-              </div>
+              {/* Links Footer - Only render if at least one valid link exists */}
+              {/* Links Footer - Only render if at least one valid link exists */}
+              {(() => {
+                const validLinksCount = 
+                  (project.repoLink && project.repoLink !== '#' ? 1 : 0) + 
+                  (project.demoLink && project.demoLink !== '#' ? 1 : 0) + 
+                  (project.caseStudyLink && project.caseStudyLink !== '#' ? 1 : 0);
+
+                if (validLinksCount === 0) return null;
+
+                return (
+                  <div className={`flex items-center mt-auto pt-4 border-t border-white/10 ${validLinksCount === 1 ? 'justify-center' : 'justify-between'}`}>
+                    {project.repoLink && project.repoLink !== '#' && (
+                      <a href={project.repoLink} className="text-gray-400 hover:text-white transition-colors" title="GitHub Repo">
+                        <FiGithub className="w-5 h-5 flex-shrink-0" />
+                      </a>
+                    )}
+                    {project.demoLink && project.demoLink !== '#' && (
+                      <a href={project.demoLink} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-neon-blue transition-colors" title="Live Demo">
+                        <FiExternalLink className="w-5 h-5 flex-shrink-0" />
+                      </a>
+                    )}
+                    {project.caseStudyLink && project.caseStudyLink !== '#' && (
+                      <a href={project.caseStudyLink} className="text-gray-400 hover:text-purple-400 transition-colors" title="Case Study">
+                        <FiFileText className="w-5 h-5 flex-shrink-0" />
+                      </a>
+                    )}
+                  </div>
+                );
+              })()}
             </div>
           ))}
         </div>
