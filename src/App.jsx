@@ -58,7 +58,6 @@ function HomeRoute() {
 
   return (
     <>
-      <Hero />
       <Projects />
       <TechStack />
     </>

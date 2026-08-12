@@ -75,7 +75,7 @@ const AboutContact = () => {
                   </div>
                   <h5 className="text-neon-blue font-medium mb-6 text-lg">Front-End Developer</h5>
                   <ul className="list-disc list-inside text-gray-400 space-y-3 text-base leading-relaxed">
-                    <li>Engineered the client-side architecture using React, React Router and JavaScript for a platform connecting researchers with students and interns interested in clinical experience, successfully supporting 200+ active users.</li>
+                    <li>Engineered the client-side architecture using React, and JavaScript for a platform connecting researchers with students and interns interested in clinical experience, successfully supporting 200+ active users.</li>
                     <li>Developed a fully responsive interface, ensuring a seamless user experience across mobile and desktop for both researchers and students.</li>
                     <li>Managed version control and codebase integration using GitHub, Collaborated closely with the backend team to define API structure and establish clear communication guidelines and data retrieval workflows</li>
                   </ul>

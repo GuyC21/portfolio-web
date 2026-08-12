@@ -32,7 +32,6 @@ const Navbar = () => {
               <Link to="/" onClick={handleHomeClick} className={`transition-colors px-3 py-2 rounded-md text-sm font-medium ${isHomePage ? 'text-white' : 'text-gray-300 hover:text-neon-blue'}`}>
                 Home
               </Link>
-              <Link to="/#projects" className="text-gray-300 hover:text-neon-blue transition-colors px-3 py-2 rounded-md text-sm font-medium">Projects</Link>
               <Link to="/#tech" className="text-gray-300 hover:text-neon-blue transition-colors px-3 py-2 rounded-md text-sm font-medium">Tech Stack</Link>
               <Link to="/about" className={`transition-colors px-3 py-2 rounded-md text-sm font-medium ${!isHomePage ? 'text-neon-blue' : 'text-gray-300 hover:text-neon-blue'}`}>
                 About
@@ -59,7 +58,6 @@ const Navbar = () => {
             <Link to="/" onClick={handleHomeClick} className={`block px-3 py-2 rounded-md text-base font-medium ${isHomePage ? 'text-white' : 'text-gray-300 hover:text-neon-blue'}`}>
               Home
             </Link>
-            <Link to="/#projects" onClick={() => setIsOpen(false)} className="text-gray-300 hover:text-neon-blue block px-3 py-2 rounded-md text-base font-medium">Projects</Link>
             <Link to="/#tech" onClick={() => setIsOpen(false)} className="text-gray-300 hover:text-neon-blue block px-3 py-2 rounded-md text-base font-medium">Tech Stack</Link>
             <Link to="/about" onClick={() => setIsOpen(false)} className={`block px-3 py-2 rounded-md text-base font-medium ${!isHomePage ? 'text-neon-blue' : 'text-gray-300 hover:text-neon-blue'}`}>
               About
