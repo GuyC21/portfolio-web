@@ -149,7 +149,7 @@ const AboutContact = () => {
                   <div className="flex flex-col sm:flex-row sm:items-baseline justify-between mb-2 gap-y-2">
                     <div className="flex flex-wrap items-baseline gap-3">
                       <h4 className="text-2xl font-bold text-white">Holon Institute Of Technology</h4>
-                      <span className="text-neon-blue font-mono text-sm bg-neon-blue/10 px-2.5 py-0.5 rounded border border-neon-blue/20">GPA: 90</span>
+                      <span className="text-neon-blue font-mono text-sm bg-neon-blue/10 px-2.5 py-0.5 rounded border border-neon-blue/20">AVG: 90</span>
                     </div>
                     <span className="text-sm text-gray-500 font-mono mt-1 sm:mt-0 bg-white/5 px-3 py-1 rounded-full whitespace-nowrap">2023-2026</span>
                   </div>
