@@ -8,11 +8,15 @@ const TechStack = () => {
     },
     {
       title: "BACKEND & DATABASES",
-      skills: ["Python", "Django", "PostgreSQL", "REST APIs", "Supabase"]
+      skills: ["Python", "FastAPI", "Django", "PostgreSQL", "REST APIs", "Supabase"]
+    },
+    {
+      title: "AI & LLM ENGINEERING",
+      skills: ["Gemini & OpenAI APIs", "Multimodal Extraction", "Prompt Eval & Regression", "Deterministic Guardrails"]
     },
     {
       title: "CLOUD & DEVOPS",
-      skills: ["Docker", "CI/CD Pipelines", "GitHub"]
+      skills: ["Docker", "CI/CD Pipelines", "GitHub", "Vercel"]
     }
   ];
 
@@ -28,7 +32,7 @@ const TechStack = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
           {categories.map((category, idx) => (
             <div 
               key={idx} 

@@ -8,6 +8,20 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
+      title: "BillingStream AI",
+      description: "An AI-powered financial automation platform that ingests supplier invoice emails, extracts structured Hebrew billing data via multimodal LLMs with deterministic math & VAT auditing, features a prompt regression & A/B evaluation suite, and syncs validated records into PostgreSQL and an atomic RTL Excel ledger.",
+      tags: ['FastAPI', 'React 19', 'Python', 'Gemini & OpenAI', 'Prompt Eval & A/B', 'PostgreSQL', 'Supabase Auth', 'Docker'],
+      demoLink: 'https://billing-stream.vercel.app/login',
+      repoLink: 'https://github.com/GuyC21/mailToExcelAutomation',
+      centerHeroCollage: true,
+      collage: [
+        '/billingstream_dashboard.png',
+        '/billingstream_prompts.png',
+        '/billingstream_review.png'
+      ]
+    },
+    {
+      id: 2,
       title: "History Voyage",
       description: "An interactive geospatial web app mapping over 29,000 historical sites across the Mediterranean, allowing you to explore and understand the heritage of the spot you stand upon.",
       tags: ['React', 'Full-Stack', 'Docker', 'GeoDjango', 'Django', 'PostGIS', 'Supabase', 'Leaflet'],
@@ -20,7 +34,7 @@ const Projects = () => {
       ]
     },
     {
-      id: 2,
+      id: 3,
       title: "Sheba Hub (A part of the Front End team)",
       description: "A platform connecting Sheba researchers, students, and apprentices to advance clinical research, innovation, and academic and medical career development.",
       tags: ['React', 'Front-End', '250+ Active Users', 'Healthcare'],
@@ -102,45 +116,79 @@ const Projects = () => {
                 transition={{ duration: 0.5, ease: "easeInOut" }}
                 className="absolute inset-0 w-full h-full bg-[#0b0f19] overflow-hidden"
               >
-                {/* Blurred Background (Landing) */}
+                {/* Blurred Background (Primary) */}
                 <div className="absolute inset-0 w-full h-full opacity-40 blur-md scale-110">
-                   <img src={activeProject.collage[0]} className="w-full h-full object-cover" alt="Landing Background" />
+                   <img src={activeProject.collage[0]} className="w-full h-full object-cover" alt={`${activeProject.title} Background`} />
                 </div>
                 
                 {/* Overlapping Floating Screenshots */}
-                <div className="absolute inset-0 flex items-center justify-center p-4">
-                  
-                  {/* Top Left (Detail Sidebar) */}
-                  <motion.div 
-                    initial={{ x: -40, opacity: 0 }}
-                    animate={{ x: 0, opacity: 1 }}
-                    transition={{ delay: 0.2, duration: 0.6, ease: "easeOut" }}
-                    className="absolute left-[2%] md:left-[5%] top-[10%] w-[45%] md:w-[35%] h-[85%] rounded-xl overflow-hidden border border-white/10 shadow-[20px_20px_60px_rgba(0,0,0,0.5)] rotate-[-1deg] z-10"
-                  >
-                    <img src={activeProject.collage[2]} className="w-full h-full object-cover object-top" alt="Detail View" />
-                  </motion.div>
+                {activeProject.centerHeroCollage ? (
+                  <div className="absolute inset-0 flex items-center justify-center p-4">
+                    {/* Left Wing (Prompts Management) */}
+                    <motion.div
+                      initial={{ x: -40, opacity: 0, rotate: -3.5 }}
+                      animate={{ x: 0, opacity: 1, rotate: -3.5 }}
+                      transition={{ delay: 0.2, duration: 0.6, ease: "easeOut" }}
+                      className="absolute left-[-4%] md:left-[1.5%] top-[19%] md:top-[17%] w-[52%] md:w-[44%] aspect-video rounded-xl overflow-hidden border border-white/15 shadow-[0_20px_50px_rgba(0,0,0,0.65)] z-10 opacity-90 group-hover:opacity-100 transition-opacity duration-500"
+                    >
+                      <img src={activeProject.collage[1]} className="w-full h-full object-cover object-top" alt={`${activeProject.title} Prompts View`} />
+                    </motion.div>
 
-                  {/* Center/Top focus (Landing) */}
-                  <motion.div 
-                    initial={{ y: -30, opacity: 0 }}
-                    animate={{ y: 0, opacity: 1 }}
-                    transition={{ delay: 0.3, duration: 0.6, ease: "easeOut" }}
-                    className="absolute right-[5%] md:right-[15%] top-[5%] w-[60%] md:w-[50%] aspect-video rounded-xl overflow-hidden border border-white/10 shadow-[0_20px_60px_rgba(0,0,0,0.5)] rotate-[2deg] z-20"
-                  >
-                    <img src={activeProject.collage[0]} className="w-full h-full object-cover object-top" alt="Landing View" />
-                  </motion.div>
-                  
-                  {/* Bottom Right (Map) */}
-                  <motion.div 
-                    initial={{ y: 50, opacity: 0 }}
-                    animate={{ y: 0, opacity: 1 }}
-                    transition={{ delay: 0.4, duration: 0.6, ease: "easeOut" }}
-                    className="absolute right-[-5%] md:right-[-10%] bottom-[-5%] md:bottom-[-10%] w-[70%] md:w-[60%] aspect-video rounded-xl overflow-hidden border border-white/10 shadow-[0_20px_60px_rgba(0,0,0,0.8)] rotate-[-2deg] z-30"
-                  >
-                    <img src={activeProject.collage[1]} className="w-full h-full object-cover" alt="Map View" />
-                  </motion.div>
+                    {/* Right Wing (Valid Invoice Review) */}
+                    <motion.div
+                      initial={{ x: 40, opacity: 0, rotate: 3.5 }}
+                      animate={{ x: 0, opacity: 1, rotate: 3.5 }}
+                      transition={{ delay: 0.25, duration: 0.6, ease: "easeOut" }}
+                      className="absolute right-[-4%] md:right-[1.5%] top-[19%] md:top-[17%] w-[52%] md:w-[44%] aspect-video rounded-xl overflow-hidden border border-white/15 shadow-[0_20px_50px_rgba(0,0,0,0.65)] z-20 opacity-90 group-hover:opacity-100 transition-opacity duration-500"
+                    >
+                      <img src={activeProject.collage[2]} className="w-full h-full object-cover object-top" alt={`${activeProject.title} Review View`} />
+                    </motion.div>
 
-                </div>
+                    {/* Center Foreground Hero (Financial Dashboard) */}
+                    <motion.div
+                      initial={{ y: 25, scale: 0.96, opacity: 0 }}
+                      animate={{ y: 0, scale: 1, opacity: 1 }}
+                      transition={{ delay: 0.35, duration: 0.6, ease: "easeOut" }}
+                      className="absolute inset-x-0 mx-auto top-[8%] md:top-[7%] w-[74%] md:w-[54%] aspect-video rounded-xl overflow-hidden border border-neon-blue/30 shadow-[0_25px_70px_rgba(0,0,0,0.9),0_0_30px_rgba(0,240,255,0.12)] z-30"
+                    >
+                      <img src={activeProject.collage[0]} className="w-full h-full object-cover object-top" alt={`${activeProject.title} Main Dashboard`} />
+                    </motion.div>
+                  </div>
+                ) : (
+                  <div className="absolute inset-0 flex items-center justify-center p-4">
+                    
+                    {/* Top Left (Detail / Secondary Feature) */}
+                    <motion.div 
+                      initial={{ x: -40, opacity: 0 }}
+                      animate={{ x: 0, opacity: 1 }}
+                      transition={{ delay: 0.2, duration: 0.6, ease: "easeOut" }}
+                      className="absolute left-[2%] md:left-[5%] top-[10%] w-[45%] md:w-[35%] h-[85%] rounded-xl overflow-hidden border border-white/10 shadow-[20px_20px_60px_rgba(0,0,0,0.5)] rotate-[-1deg] z-10"
+                    >
+                      <img src={activeProject.collage[2]} className="w-full h-full object-cover object-top" alt={`${activeProject.title} Detail View`} />
+                    </motion.div>
+
+                    {/* Center/Top focus (Primary Overview) */}
+                    <motion.div 
+                      initial={{ y: -30, opacity: 0 }}
+                      animate={{ y: 0, opacity: 1 }}
+                      transition={{ delay: 0.3, duration: 0.6, ease: "easeOut" }}
+                      className="absolute right-[5%] md:right-[15%] top-[5%] w-[60%] md:w-[50%] aspect-video rounded-xl overflow-hidden border border-white/10 shadow-[0_20px_60px_rgba(0,0,0,0.5)] rotate-[2deg] z-20"
+                    >
+                      <img src={activeProject.collage[0]} className="w-full h-full object-cover object-top" alt={`${activeProject.title} Primary View`} />
+                    </motion.div>
+                    
+                    {/* Bottom Right (Foreground Feature) */}
+                    <motion.div 
+                      initial={{ y: 50, opacity: 0 }}
+                      animate={{ y: 0, opacity: 1 }}
+                      transition={{ delay: 0.4, duration: 0.6, ease: "easeOut" }}
+                      className="absolute right-[-5%] md:right-[-10%] bottom-[-5%] md:bottom-[-10%] w-[70%] md:w-[60%] aspect-video rounded-xl overflow-hidden border border-white/10 shadow-[0_20px_60px_rgba(0,0,0,0.8)] rotate-[-2deg] z-30"
+                    >
+                      <img src={activeProject.collage[1]} className="w-full h-full object-cover" alt={`${activeProject.title} Feature View`} />
+                    </motion.div>
+
+                  </div>
+                )}
               </motion.div>
             ) : (
               <motion.img
