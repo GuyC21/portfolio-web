@@ -56,7 +56,7 @@ const AboutContact = () => {
             {/* Bio */}
             <div className="prose prose-invert max-w-none mb-20">
               <p className="text-gray-300 text-lg leading-relaxed font-light">
-                About to graduate from Holon Institute of Technology with a B.Sc in Computer Science. Former Data Analysis team leader. Looking to apply the analytical background and web development skills in a Developer role.
+                Graduated from Holon Institute of Technology with a B.Sc in Computer Science (92 Average). Former Data Analysis team leader. Looking to apply my background and web development skills in a Developer role.
               </p>
             </div>
 
